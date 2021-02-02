@@ -1,0 +1,1 @@
+[stock](https://www.newtraderu.com/2020/08/25/current-michael-burry-portfolio-2020/)
